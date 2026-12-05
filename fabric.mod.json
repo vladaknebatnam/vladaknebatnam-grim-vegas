@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "grimvegas",
+  "version": "${version}",
+  "name": "Grim Vegas",
+  "description": "Казино, микрозаймы, коллекторы и сомнительные вещества. Чёрная комедия про алмазную экономику.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.grimvegas.GrimVegas"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
